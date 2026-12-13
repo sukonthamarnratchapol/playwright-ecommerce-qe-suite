@@ -4,7 +4,7 @@ An end-to-end, API, and performance test automation framework built with **Playw
 
 ## Live Test Report
 View the latest automated test execution report deployed via GitHub Actions:
-**[Live Playwright HTML Report](https://<YOUR_GITHUB_USERNAME>.github.io/playwright-ecommerce-qe-suite/)**
+**[Live Playwright HTML Report](https://sukonthamarnratchapol.github.io/playwright-ecommerce-qe-suite/)**
 
 ---
 
