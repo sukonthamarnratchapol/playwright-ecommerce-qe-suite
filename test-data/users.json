@@ -7,7 +7,7 @@
   },
   {
     "scenario": "SQL injection payload in email field",
-    "email": "admin' OR '1'='1@example.com",
+    "email": "'OR'1'='1@example.com",
     "password": "Password123!",
     "expectedError": "Your email or password is incorrect!"
   },
