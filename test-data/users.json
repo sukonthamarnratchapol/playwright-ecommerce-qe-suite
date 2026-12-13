@@ -1,0 +1,20 @@
+[
+  {
+    "scenario": "Unregistered email and password",
+    "email": "nonexistent_user_9999@example.com",
+    "password": "WrongPassword123!",
+    "expectedError": "Your email or password is incorrect!"
+  },
+  {
+    "scenario": "SQL injection payload in email field",
+    "email": "admin' OR '1'='1@example.com",
+    "password": "Password123!",
+    "expectedError": "Your email or password is incorrect!"
+  },
+  {
+    "scenario": "Valid email format with whitespace padding",
+    "email": "  invalid_space@example.com  ",
+    "password": "Password123!",
+    "expectedError": "Your email or password is incorrect!"
+  }
+]
